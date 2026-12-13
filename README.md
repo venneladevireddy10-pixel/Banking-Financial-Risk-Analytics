@@ -11,6 +11,7 @@ The Banking & Financial Risk Analytics project is an end-to-end financial analyt
 The project consists of two major parts:
 
 **Part 1 – Banking Data Analytics**
+
 - Synthetic banking data generation using Python.
 - Data cleaning and transformation using Excel.
 - Financial calculations and PivotTables.
@@ -18,6 +19,7 @@ The project consists of two major parts:
 - Banking performance and repayment risk analysis.
 
 **Part 2 – FINSIGHT 360 AI Financial Analytics**
+
 - Excel workbook upload and validation.
 - Financial KPI calculations using Python and Pandas.
 - AI-assisted financial question answering.
@@ -83,21 +85,26 @@ The Excel workbook contains four main sheets.
 
 ### Customer_Details
 
-Contains customer information such as Customer ID, customer name, city, signup date and branch ID.
+Contains customer information such as Customer ID, Branch ID, Age, Employment Type, Monthly Income and City.
 
 ### Loan_Applications
 
-Contains loan information such as Loan ID, Customer ID, Loan Type, Loan Amount, Loan Status and Branch ID.
+Contains loan information such as Loan ID, Customer ID, Loan Type, Loan Amount, Interest Rate, Loan Tenure, EMI Amount, Application Date, Loan Status, Branch ID and Loan Category.
 
 ### Repayment_History
 
-Contains repayment information such as Repayment ID, Loan ID, due date, payment date, amount due and amount paid.
+Contains repayment information such as Repayment ID, Loan ID, Due Date, Payment Date, Amount Due and Amount Paid.
 
-Calculated columns include Outstanding Amount, Overdue Days, Calculated Payment Status and Risk Category.
+Calculated columns include:
+
+- Outstanding Amount
+- Overdue Days
+- Calculated Payment Status
+- Risk Category
 
 ### Branch_Details
 
-Contains branch information such as Branch ID, branch name and location.
+Contains branch information such as Branch ID, Branch Name, City and Region.
 
 ## 6. Python Data Generation
 
@@ -147,14 +154,16 @@ The Power BI dashboard contains three major analytical pages.
 
 ### Page 1 – Loan Overview
 
-KPIs:
+**KPIs:**
+
 - Total Loans
 - Approved Loans
 - Pending Loans
 - Rejected Loans
 - Total Loan Amount
 
-Visualisations:
+**Visualisations:**
+
 - Loan status distribution.
 - Loan count by loan type.
 - Branch-wise loan distribution.
@@ -162,42 +171,50 @@ Visualisations:
 
 ### Page 2 – Repayment Analysis
 
-KPIs:
+**KPIs:**
+
 - Total Amount Due
 - Total Amount Paid
 - Total Outstanding Amount
 - Overdue Repayments
 - Critical Risk Repayments
 
-Visualisations:
+**Visualisations:**
+
 - Repayment status distribution.
 - Repayment risk distribution.
 - Outstanding amount by risk category.
 
 ### Page 3 – Risk Analysis
 
-KPIs:
+**KPIs:**
+
 - Low Risk Repayments
 - Medium Risk Repayments
 - High Risk Repayments
 - Critical Risk Repayments
 - Overdue Repayments
 
-Visualisations:
+**Visualisations:**
+
 - Risk category distribution.
 - Average overdue days by risk category.
 - Outstanding amount by risk category.
 
-## Part 1 Dashboard Screenshots
+### Part 1 Dashboard Screenshots
 
-### 1. Loan Overview
+**1. Loan Overview**
+
 ![Loan Overview](Documentation/Loan_Overview.png)
 
-### 2. Repayment Analysis
+**2. Repayment Analysis**
+
 ![Repayment Analysis](Documentation/Repayment_Analysis.png)
 
-### 3. Risk Analysis
+**3. Risk Analysis**
+
 ![Risk Analysis](Documentation/Risk_Analysis.png)
+
 ## 9. Key Business Insights
 
 Based on the synthetic banking dataset:
@@ -315,6 +332,8 @@ The following screenshots demonstrate the application interface and its major an
 
 ![Loan Overview](Part_2_AI_Report_Generator/screenshots/02_Loan_Overview.png.png)
 
+![Loan Overview Additional View](Part_2_AI_Report_Generator/screenshots/02_Loan_Overview_02.png)
+
 ![Loan Portfolio](Part_2_AI_Report_Generator/screenshots/03_Loan_Portfolio.png.png)
 
 ![Loan Portfolio Additional View](Part_2_AI_Report_Generator/screenshots/03_Loan_Portfolio_02.png.png)
@@ -327,9 +346,13 @@ The following screenshots demonstrate the application interface and its major an
 
 ![Branch Performance](Part_2_AI_Report_Generator/screenshots/05_branch_performance.png.png)
 
+![Branch Performance Additional View](Part_2_AI_Report_Generator/screenshots/05_branch_performance_02.png.png)
+
 ### 11.5 Insights and Recommendations
 
 ![Insights and Recommendations](Part_2_AI_Report_Generator/screenshots/06_insights_recommendations.png.png)
+
+![Insights and Recommendations Additional View](Part_2_AI_Report_Generator/screenshots/06_insights_recommendations_02.png.png)
 
 ### 11.6 Anomaly Detection
 
@@ -346,6 +369,8 @@ The following screenshots demonstrate the application interface and its major an
 ### 11.9 Data Explorer
 
 ![Data Explorer](Part_2_AI_Report_Generator/screenshots/10_data_explorer.png.png)
+
+![Data Explorer Additional View](Part_2_AI_Report_Generator/screenshots/10_data_explorer_02.png.png)
 
 ### 11.10 AI Financial Assistant
 
@@ -381,11 +406,13 @@ The following screenshots demonstrate financial question answering and unsupport
 
 ![Management Reports](Part_2_AI_Report_Generator/screenshots/12_Management_Reports.png.png)
 
+![Management Reports Additional View 1](Part_2_AI_Report_Generator/screenshots/12_Management_Reports_02.png.png)
+
+![Management Reports Additional View 2](Part_2_AI_Report_Generator/screenshots/12_Management_Reports_03.png.png)
+
 ### Word Management Report
 
 ![Word Management Report](Part_2_AI_Report_Generator/screenshots/Word_Management_Report.png.png)
-
-### Word Management Report – Additional View
 
 ![Word Management Report Additional View](Part_2_AI_Report_Generator/screenshots/Word_Management_Report_02.png.png)
 
@@ -393,20 +420,11 @@ The following screenshots demonstrate financial question answering and unsupport
 
 ![PDF Management Report](Part_2_AI_Report_Generator/screenshots/Pdf_Management_Report.png.png)
 
-### PDF Management Report – Additional View
-
 ![PDF Management Report Additional View](Part_2_AI_Report_Generator/screenshots/Pdf_Management_Report_02.png.png)
-
-Additional management report screenshots:
-
-- `12_Management_Reports_02.png.png`
-- `12_Management_Reports_03.png.png`
-
-These are retained in the screenshots folder as additional evidence.
 
 ## 14. Sample Management Reports
 
-Generated management report files are available in:
+Generated management report files are available in the `Part_2_AI_Report_Generator/sample_reports/` folder.
 
 **Word Report**
 
@@ -436,9 +454,9 @@ Banking-Financial-Risk-Analytics/
 │   ├── Business_Insights.md
 │   ├── GitHub_Workflow.md
 │   ├── Data_Quality_Issues.md
-│   ├── Loan Overview.png
-│   ├── Repayment Analysis.png
-│   └── Risk Analysis.png
+│   ├── Loan_Overview.png
+│   ├── Repayment_Analysis.png
+│   └── Risk_Analysis.png
 │
 ├── Part_2_AI_Report_Generator/
 │   ├── app.py
@@ -509,7 +527,7 @@ Upload the banking Excel workbook containing the required sheets and columns to 
 
 ## 17. Responsible AI and Data Handling
 
-- The project uses synthetic training data.
+- The project uses synthetic data.
 - Python and Pandas are the source of truth for numerical calculations.
 - AI is used to explain financial results and provide analytical assistance.
 - AI-generated explanations require human review.
