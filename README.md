@@ -188,18 +188,15 @@ Visualisations:
 - Average overdue days by risk category.
 - Outstanding amount by risk category.
 
-### Part 1 Dashboard Screenshots
+## Part 1 Dashboard Screenshots
 
-**Loan Overview**
-
+### 1. Loan Overview
 ![Loan Overview](Documentation/Loan%20Overview.png)
 
-**Repayment Analysis**
-
+### 2. Repayment Analysis
 ![Repayment Analysis](Documentation/Repayment%20Analysis.png)
 
-**Risk Analysis**
-
+### 3. Risk Analysis
 ![Risk Analysis](Documentation/Risk%20Analysis.png)
 
 ## 9. Key Business Insights
