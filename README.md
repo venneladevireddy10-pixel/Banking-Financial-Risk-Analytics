@@ -191,14 +191,13 @@ Visualisations:
 ## Part 1 Dashboard Screenshots
 
 ### 1. Loan Overview
-![Loan Overview](Documentation/Loan%20Overview.png)
+![Loan Overview](Documentation/Loan_Overview.png)
 
 ### 2. Repayment Analysis
-![Repayment Analysis](Documentation/Repayment%20Analysis.png)
+![Repayment Analysis](Documentation/Repayment_Analysis.png)
 
 ### 3. Risk Analysis
-![Risk Analysis](Documentation/Risk%20Analysis.png)
-
+![Risk Analysis](Documentation/Risk_Analysis.png)
 ## 9. Key Business Insights
 
 Based on the synthetic banking dataset:
